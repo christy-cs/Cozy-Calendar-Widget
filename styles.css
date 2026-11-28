@@ -9,23 +9,9 @@ body {
   height: 100vh;
   user-select: none;
   -webkit-app-region: drag;
-  background-image: url("assets/main-background.png");
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center;
-}
-
-.app {
 
 }
 
-button,
-input,
-textarea,
-select {
-  -webkit-app-region: no-drag;
-  cursor: pointer;
-}
 
 .app{
     display: flex;
@@ -35,6 +21,11 @@ select {
     gap: 0.5rem;
     width: 13.375rem;
     padding: 1rem 1.0625rem;
+    background-image: url("assets/main-background.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0.9;
 }
 button,
 input,
@@ -76,7 +67,7 @@ select {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 1.5rem;
+    gap: 2.75rem;
     border:2px solid #FFD7E1;
     border-radius: 1rem;
     overflow: hidden;
@@ -94,7 +85,7 @@ select {
     -webkit-text-stroke-width: 1.5px;
     -webkit-text-stroke-color: #CCB7E5;
     font-family: Pixelify Sans;
-    font-size: 4.5rem;
+    font-size: 6.5rem;
     font-style: normal;
     font-weight: 400;
     line-height: 1rem; 
@@ -114,7 +105,7 @@ select {
     -webkit-text-stroke-width: 1.5px;
     -webkit-text-stroke-color: #CCB7E5;
     font-family: Pixelify Sans;
-    font-size: 1.5rem;
+    font-size: 2rem;
     font-style: normal;
     font-weight: 400;
     line-height: 1.1rem; 
