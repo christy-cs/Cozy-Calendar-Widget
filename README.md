@@ -4,6 +4,7 @@ A custom pastel-themed desktop calender widget built with **Electron**, **HTML**
 
 ## Preview
 ![Final Calendar Widget Preview](assets/preview.png)
+![Final Calendar Widget Preview](assets/preview-on-mac.png)
 
 ## Visual 
 - **Title**: A rounded capsule header displaying the widget title ('Christina's calendar).
