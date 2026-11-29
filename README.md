@@ -6,3 +6,4 @@ A custom pastel-themed desktop calender widget built with **Electron**, **HTML**
 ![Final Calendar Widget Preview](assets/preview.png)
 
 ## Visual 
+
